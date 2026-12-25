@@ -1,0 +1,9 @@
+# 本機專案筆記與執行產出，不進公開 repo
+PROJECT.md
+docs/workflow-internal.md
+logs/
+runs/
+tests/frames/
+tests/run1/
+__pycache__/
+*.pyc
